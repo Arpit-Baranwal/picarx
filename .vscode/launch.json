@@ -1,0 +1,34 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "Debug in Conda rl",
+            "type": "python",
+            "request": "launch",
+            "program": "${file}",
+            "console": "integratedTerminal",
+            "python": "/home/arpit/anaconda3/envs/rl/bin/python",
+            "cwd": "${workspaceFolder}",
+            "env": {
+                "PYTHONPATH": "${workspaceFolder}"
+            }
+        },
+        {
+            "name": "Debug Module",
+            "type": "python",
+            "request": "launch",
+            "module": "${command:pickPythonModule}",
+            "console": "integratedTerminal",
+            "python": "/home/arpit/anaconda3/envs/rl/bin/python"
+        },
+        {
+            "name": "Debug with Args",
+            "type": "python",
+            "request": "launch",
+            "program": "${file}",
+            "args": [],
+            "console": "integratedTerminal",
+            "python": "/home/arpit/anaconda3/envs/rl/bin/python"
+        }
+    ]
+}
